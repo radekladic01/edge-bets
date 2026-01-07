@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EDGE BETS – Professional Betting Advisory</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    background: #0b0b0b;
+    color: #eaeaea;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    border-bottom: 1px solid #222;
+}
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.lang-switch span {
+    margin-left: 15px;
+    cursor: pointer;
+    opacity: 0.6;
+}
+.lang-switch span.active {
+    opacity: 1;
+    color: #d4af37;
+}
+section {
+    padding: 90px 60px;
+    max-width: 1200px;
+    margin: auto;
+}
+.hero h1 {
+    font-size: 54px;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 20px;
+    max-width: 650px;
+    opacity: 0.85;
+}
+.btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 40px;
+    background: #d4af37;
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+}
+.pricing {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+    gap: 30px;
+}
+.card {
+    border: 1px solid #222;
+    padding: 30px;
+}
+.card h3 {
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+footer {
+    text-align: center;
+    padding: 40px;
+    border-top: 1px solid #222;
+    font-size: 14px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">EDGE BETS</div>
+    <div class="lang-switch">
+        <span onclick="setLang('cz')" class="active">CZ</span>
+        <span onclick="setLang('en')">EN</span>
+        <span onclick="setLang('de')">DE</span>
+    </div>
+</header>
+
+<section class="hero">
+    <h1 id="title">Profesionální sázkařské poradenství</h1>
+    <p id="subtitle">Nesázíme sporty. Sázíme tam, kde existuje dlouhodobá výhoda.</p>
+    <a href="#pricing" class="btn" id="cta">VSTOUPIT DO ČLENSTVÍ</a>
+</section>
+
+<section>
+    <h2 id="philoTitle">Filozofie</h2>
+    <p id="philoText">
+        EDGE BETS je profesionální poradenská služba zaměřená na analýzu trhu, hodnotu a řízení rizika.
+        Rozhodování je založeno výhradně na datech, nikoliv na emocích nebo preferencích.
+    </p>
+</section>
+
+<section id="pricing">
+    <h2 id="pricingTitle">Členství</h2>
+    <div class="pricing">
+
+        <div class="card">
+            <h3>STANDARD – TÝDEN</h3>
+            <p><strong>100 €</strong></p>
+            <p>2 tipy denně<br>Uzavřená komunita</p>
+        </div>
+
+        <div class="card">
+            <h3>STANDARD – MĚSÍC</h3>
+            <p><strong>300 €</strong></p>
+            <p>cca 80 tipů<br>Přístup ke statistikám</p>
+        </div>
+
+        <div class="card">
+            <h3>VIP – TÝDEN</h3>
+            <p><strong>150 €</strong></p>
+            <p>4 tipy denně<br>VIP sekce</p>
+        </div>
+
+        <div class="card">
+            <h3>VIP – MĚSÍC</h3>
+            <p><strong>400 €</strong></p>
+            <p>cca 140 tipů<br>Prioritní přístup</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 id="communityTitle">Komunita</h2>
+    <p id="communityText">
+        Tipy jsou poskytovány výhradně v uzavřené komunitě.
+        Přístup je možný pouze po schválení členství.
+    </p>
+    <p><strong>Odkaz na komunitu je poskytován individuálně.</strong></p>
+</section>
+
+<section>
+    <h2 id="accessTitle">Přístup</h2>
+    <p id="accessText">
+        Po aktivaci členství obdržíš unikátní přístupový kód.
+        Tento kód slouží k ověření a zařazení do odpovídající sekce komunity.
+    </p>
+</section>
+
+<footer>
+    <p id="warning">
+        Sázky jsou rizikové. Poskytované informace mají poradenský charakter. Pouze 18+.
+    </p>
+</footer>
+
+<script>
+const content = {
+cz:{
+title:"Profesionální sázkařské poradenství",
+subtitle:"Nesázíme sporty. Sázíme tam, kde existuje dlouhodobá výhoda.",
+cta:"VSTOUPIT DO ČLENSTVÍ",
+philoTitle:"Filozofie",
+philoText:"EDGE BETS je profesionální poradenská služba zaměřená na analýzu trhu, hodnotu a řízení rizika.",
+pricingTitle:"Členství",
+communityTitle:"Komunita",
+communityText:"Tipy jsou poskytovány výhradně v uzavřené komunitě. Přístup je možný pouze po schválení členství.",
+accessTitle:"Přístup",
+accessText:"Po aktivaci členství obdržíš unikátní přístupový kód pro odpovídající kategorii.",
+warning:"Sázky jsou rizikové. Poskytované informace mají poradenský charakter. Pouze 18+."
+},
+en:{
+title:"Professional Betting Advisory",
+subtitle:"We don’t bet sports. We bet where long-term value exists.",
+cta:"JOIN MEMBERSHIP",
+philoTitle:"Philosophy",
+philoText:"EDGE BETS is a professional advisory service focused on market analysis, value and risk management.",
+pricingTitle:"Membership",
+communityTitle:"Community",
+communityText:"Tips are shared exclusively within a private community. Access is granted after approval.",
+accessTitle:"Access",
+accessText:"After activation, you will receive a unique access code for your membership category.",
+warning:"Betting involves risk. Advisory service only. 18+."
+},
+de:{
+title:"Professionelle Wettberatung",
+subtitle:"Wir wetten dort, wo langfristiger Mehrwert besteht.",
+cta:"MITGLIED WERDEN",
+philoTitle:"Philosophie",
+philoText:"EDGE BETS ist ein professioneller Beratungsdienst mit Fokus auf Marktanalyse und Wert.",
+pricingTitle:"Mitgliedschaft",
+communityTitle:"Community",
+communityText:"Tipps werden ausschließlich in einer geschlossenen Community geteilt.",
+accessTitle:"Zugang",
+accessText:"Nach Aktivierung erhältst du einen individuellen Zugangscode.",
+warning:"Wetten sind risikoreich. Nur Beratungsdienst. 18+."
+}
+};
+
+function setLang(lang){
+document.querySelectorAll('.lang-switch span').forEach(s=>s.classList.remove('active'));
+event.target.classList.add('active');
+for(let id in content[lang]){
+document.getElementById(id).innerText = content[lang][id];
+}
+}
+</script>
+
+</body>
+</html>
